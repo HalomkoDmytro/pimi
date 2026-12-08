@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://halomkodmytro.github.io/pimi/sitemap.xml
